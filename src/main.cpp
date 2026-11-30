@@ -1,6 +1,4 @@
-// USB MIDI - STM32F103C8T6
-// USBLibrarySTM32 harus dipanggil sebelum header lainnya.
-
+#include <Arduino.h>
 #include "USBAPI.h"
 #include "PluggableUSB.h"
 #include "MIDIUSB.h"
